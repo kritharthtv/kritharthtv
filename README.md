@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm T V Kritharth</h1>
+<h1 align="center">Hello, I'm T V Kritharth</h1>
 
 <h3 align="center">BCA Student | Aspiring Front-End Developer</h3>
 
