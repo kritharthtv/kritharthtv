@@ -1,10 +1,14 @@
-\<h1 align="center">Hi 👋, I'm T V Kritharth\</h1>
+<h1 align="center">Hi 👋, I'm T V Kritharth</h1>
 
-\<h3 align="center">BCA Student | Aspiring Front-End Developer\</h3>
+<h3 align="center">BCA Student | Aspiring Front-End Developer</h3>
 
-\<p align="center">   Exploring Web Development, Python and AWS Cloud. \</p>
+<p align="center">
+  Web Development | Python | AWS Cloud
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=kritharthtv&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=kritharthtv\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" /> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kritharthtv&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
+</p>
 
 ---
 
@@ -12,10 +16,10 @@
 
 - 🎓 BCA student at Srinivas University, Mangalore.
 - 💻 Interested in Front-End Development and Software Development.
-- 🌱 Currently strengthening my HTML, CSS and JavaScript skills.
+- 🌱 Improving my HTML, CSS and JavaScript skills.
 - ☁️ Exploring AWS Cloud and cloud computing.
-- 🐍 Learning Python and improving my programming fundamentals.
-- 🚀 Building practical projects to develop my technical knowledge.
+- 🐍 Learning Python programming.
+- 🚀 Building practical projects to improve my technical skills.
 - 📍 Kasaragod, Kerala, India.
 
 ---
@@ -24,39 +28,37 @@
 
 ### Languages & Web Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,php,python,mysql](https://skillicons.dev/icons?i=html,css,js,php,python,mysql)" alt="Technical Skills" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,mysql" />
+</p>
 
 ### Tools & Platforms
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,xampp,aws](https://skillicons.dev/icons?i=git,github,vscode,xampp,aws)" alt="Tools and Platforms" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,aws" />
+</p>
 
 ---
 
-## 📂 My Projects
+## 📂 Projects
 
 ### 1. Campus Lost & Found Management System
-
-A web-based application designed to manage lost and found items within a campus environment.
+A web-based application for managing lost and found items within a campus.
 
 **Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
 
 ### 2. Railway Ticket Booking System
-
-A web-based railway ticket booking interface with form validation and responsive design.
+A web-based railway ticket booking interface with form validation.
 
 **Technologies:** HTML, CSS, JavaScript.
 
 ### 3. Python File Organizer
-
-A Python desktop application that automatically organizes files into categorized folders.
+A desktop application that automatically organizes files into categorized folders.
 
 **Technologies:** Python, Tkinter.
 
 ### 4. Computer Basics Quiz
-
-An interactive quiz application designed to test basic computer knowledge.
+An interactive quiz application for testing basic computer knowledge.
 
 **Technologies:** HTML, CSS, JavaScript.
 
@@ -74,14 +76,28 @@ An interactive quiz application designed to test basic computer knowledge.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=kritharthtv&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=kritharthtv\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kritharthtv&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kritharthtv\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kritharthtv&show_icons=true&theme=tokyonight&hide_border=true" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kritharthtv&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/kritharthtv/](https://www.linkedin.com/in/kritharthtv/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/kritharthtv](https://github.com/kritharthtv)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/kritharthtv/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+
+  <a href="https://github.com/kritharthtv">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">   \<i>Learning, building and growing through technology.\</i> \</p>
+<p align="center">
+  <i>Learning, building and growing through technology.</i>
+</p>
